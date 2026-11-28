@@ -7,4 +7,4 @@ workers_dev = true
 
 [[kv_namespaces]]
 binding = "ORDERS"
-id = "ВСТАВЬ_ID_KV"
+id = "e17087f13b4840c09af32e6abb470f55"
