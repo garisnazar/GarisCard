@@ -1,0 +1,10 @@
+
+name = "gariscard"
+main = "src/index.js"
+compatibility_date = "2026-11-28"
+
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "ORDERS"
+id = "ВСТАВЬ_ID_KV"
